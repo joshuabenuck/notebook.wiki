@@ -26,12 +26,14 @@ Need to run this on new systems.
 The recommendation is to create a git project based on the original SVN source.
 
 Initial creation
+
     git svn clone -s http://subversion.example.com/ myclone
     cd myclone
     git remote add origin git@example.com:project.git
     git push origin master
 
 Add as a sub project to the git project
+
     cd /path/to/gitproject
     git submodule add git://example.com/project.git -- svn-project
     git add svn-project
