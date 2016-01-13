@@ -40,6 +40,7 @@ Add as a sub project to the git project
     git commit -m"Add submodule"
 
 To update the sub project source
+
     cd /path/to/gitproject/svn-project
     git checkout master
     git pull
