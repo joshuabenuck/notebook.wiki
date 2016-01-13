@@ -15,6 +15,13 @@ Need to run this on new systems.
 
 ### git submodules
 
+[[Page on submodules]](http://git-scm.com/book/en/v2/Git-Tools-Submodules) - Looks to be taken from an online book on git.
+
+    git submodule add URL
+    git submodule init
+    git submodule update
+    git clone --recursive URL
+
 ### git svn submodules
 The recommendation is to create a git project based on the original SVN source.
 
