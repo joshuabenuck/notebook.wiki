@@ -1,4 +1,5 @@
 ## Regular Usage
+
     git add files_or_glob
     git commit -m "Commit message"
     git push origin master
@@ -6,6 +7,7 @@
 ## System Setup
 
 Need to run this on new systems.
+
     git config --global user.email "you@example.com"
     git config --user.name "Your Name"
 
