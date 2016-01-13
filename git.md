@@ -1,3 +1,7 @@
+## Regular Usage
+
+## Repo Setup
+
 ### git submodules
 
 ### git svn submodules
@@ -23,5 +27,5 @@ To update the sub project source
     git add svn-project
     git commit -m"Update submodule"
 
-#### References
-[SVN as submodule](http://stackoverflow.com/questions/465042/is-it-possible-to-have-a-subversion-repository-as-a-git-submodule)
+### References
+[SVN as submodule](http://stackoverflow.com/questions/465042/is-it-possible-to-have-a-subversion-repository-as-a-git-submodule) - Stack overflow post
