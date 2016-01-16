@@ -1,5 +1,38 @@
+### Essential command line tools
+
+  * cp - copies files
+  * mv - moves files
+  * cd - changes
+  * ls - list directory
+  * grep - look for strings in files or streams
+  * find - find files and possibly execute commands
+  * man - look up help for commands or C APIs
+  * kill - stop a process
+  * killall - stop all processes of a given name
+  * ps - list running processes
+  * shutdown
+  * reboot
+  
+### Essential concepts
+
+  * file permissions - read / write / execute / switch user
+  * file ownership - user / group / other
+  * foreground / background shell tasks
+  * stream redirection
+  * stdout, stderr, stdin
+  * symlinks vs hardlinks vs regular files
+  * device files
+
+### Advanced commands
+
+  * sed, awk
+
 ### Run a command periodically
 
   * watch - will run a command after a given number of seconds
   * when-changed - python script to run a command when a file or directory has changed (pip install when-changed)
   * [Post](http://superuser.com/questions/181517/how-to-execute-a-command-whenever-a-file-changes) with other options.
+
+### Package management
+
+  * [SO](http://superuser.com/questions/10997/find-what-package-a-file-belongs-to-in-ubuntu-debian) post on how to find which package installed a given file.
