@@ -4,6 +4,7 @@ Welcome to the notebook wiki!
 - [[github]] - GitHub specific info.
 - [[tmux]] - tmux cheatsheet
 - [[python]] - python cheatsheet
+- [[shell]] - shell tips and tricks
 
 Tools to investigate:
 
