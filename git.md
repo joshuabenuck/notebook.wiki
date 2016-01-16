@@ -57,7 +57,7 @@ Initial creation
 
 Notes:
 
-  * Repo must exist first, modified from orig to use github url. See this [github]() help page.
+  * Repo must exist first, modified from orig to use github url. See this [github](https://help.github.com/articles/adding-a-remote/) help page.
   * May need to use the --no-minimize-url option. See this [SO](http://stackoverflow.com/questions/1453416/git-svn-clone-checkouts-wrong-repo) post.
   * Don't use the -s option, it breaks if you don't have access to the root of the repo. See this [SO](http://stackoverflow.com/questions/1493052/git-svn-anonymous-checkout-fails-with-s) post.
 
