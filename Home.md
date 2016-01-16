@@ -4,3 +4,8 @@ Welcome to the notebook wiki!
 - [[github]] - GitHub specific info.
 - [[tmux]] - tmux cheatsheet
 - [[python]] - python cheatsheet
+
+Tools to investigate:
+
+- [autotest](https://autotest.github.io/) - used to test the Linux kernel
+- [buildbot](http://buildbot.net/) - used to test Chromium and Python
