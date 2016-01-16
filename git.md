@@ -13,9 +13,31 @@ Need to run this on new systems.
 
 ## Repo Setup
 
+### init from existing source
+
+Create a new repository on the command line
+
+    echo "# vusb-analyzer" >> README.md
+    git init
+    git add README.md
+    git commit -m "first commit"
+    git remote add origin https://github.com/joshuabenuck/vusb-analyzer.git
+    git push -u origin master
+
+Push an existing repository from the command line
+
+    git remote add origin https://github.com/joshuabenuck/vusb-analyzer.git
+    git push -u origin master
+
+Import code from another repository
+
+    https://import.github.com/joshuabenuck/vusb-analyzer/import
+
+You can initialize this repository with code from a Subversion, Mercurial, or TFS project.
+
 ### git submodules
 
-[[Page on submodules]](http://git-scm.com/book/en/v2/Git-Tools-Submodules) - Looks to be taken from an online book on git.
+[Page on submodules](http://git-scm.com/book/en/v2/Git-Tools-Submodules) - Looks to be taken from an online book on git.
 
     git submodule add URL
     git submodule init
@@ -23,14 +45,21 @@ Need to run this on new systems.
     git clone --recursive URL
 
 ### git svn submodules
+
 The recommendation is to create a git project based on the original SVN source.
 
 Initial creation
 
-    git svn clone -s http://subversion.example.com/ myclone
+    git svn clone http://subversion.example.com/ myclone
     cd myclone
-    git remote add origin git@example.com:project.git
+    git remote add origin https://github.com/user/repo.git
     git push origin master
+
+Notes:
+
+  * Repo must exist first, modified from orig to use github url. See this [github]() help page.
+  * May need to use the --no-minimize-url option. See this [SO](http://stackoverflow.com/questions/1453416/git-svn-clone-checkouts-wrong-repo) post.
+  * Don't use the -s option, it breaks if you don't have access to the root of the repo. See this [SO](http://stackoverflow.com/questions/1493052/git-svn-anonymous-checkout-fails-with-s) post.
 
 Add as a sub project to the git project
 
