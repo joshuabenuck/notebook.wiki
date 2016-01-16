@@ -22,6 +22,10 @@
   * stdout, stderr, stdin
   * symlinks vs hardlinks vs regular files
   * device files
+  * command line history
+  * runlevels
+  * startup scripts
+  * kernel / kernel modules
 
 ### Advanced commands
 
