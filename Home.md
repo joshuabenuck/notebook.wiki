@@ -5,6 +5,7 @@ Welcome to the notebook wiki!
 - [[tmux]] - tmux cheatsheet
 - [[python]] - python cheatsheet
 - [[shell]] - shell tips and tricks
+- [[usb]] - USB APIs and specifications
 
 Tools to investigate:
 
