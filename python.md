@@ -1,4 +1,4 @@
-## Dealing with binary data.
+### Dealing with binary data.
 
 These functions are useful when dealing with binary data.
 
@@ -6,10 +6,14 @@ These functions are useful when dealing with binary data.
   * chr - return the character represented by the int value.
   * struct - module that parses strings based on format like strings.
 
-## misc
+### Testing
+
+  * [test detection](http://stackoverflow.com/questions/1457104/nose-unable-to-find-tests-in-ubuntu) - Details what nosetests looks for when identifying test files.
+
+### misc
 
   * time.sleep - takes number of seconds to sleep. not milliseconds.
 
-## pyserial
+### pyserial
 
   * [pyserial](https://pythonhosted.org/pyserial/shortintro.html) introduction.
