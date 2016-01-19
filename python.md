@@ -13,6 +13,7 @@ These functions are useful when dealing with binary data.
 ### misc
 
   * time.sleep - takes number of seconds to sleep. not milliseconds.
+  * [Queue](https://pymotw.com/2/Queue/) - while not queue.empty: i = queue.get()
 
 ### pyserial
 
