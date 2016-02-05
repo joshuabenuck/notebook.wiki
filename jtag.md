@@ -6,7 +6,10 @@ JTAG allows you to single step code running directly on the processor. It also a
 
 ## How can I use it?
 
-You need your device to expose JTAG pins and then you need to attach a JTAG adapter to those pins. [This](https://www.adafruit.com/products/1369) SEGGER J-Link sold by Adafruit is the one I've been considering. It's cheap at $70 (non-commercial, education use only!).
+You need your device to expose JTAG pins and then you need to attach a JTAG adapter to those pins.
+
+  * [This](https://www.adafruit.com/products/1369) SEGGER J-Link sold by Adafruit is the one I've been considering. It's cheap at $70 (non-commercial, education use only!).
+  * Dangerous Prototypes [Bus Blaster](http://dangerousprototypes.com/docs/Bus_Blaster) is another one to explore. It's only $35 or $45.
 
 ## Is it supported?
 
@@ -23,9 +26,19 @@ Here are the challenges:
 
 What? Secondary MCU? Yes, the Teensy has a secondary MCU which contains the bootloader which is CLOSED SOURCE! You can buy a preprogrammed chip from PJRC [here](https://www.pjrc.com/store/ic_mini54_tqfp.html) or for newer designs [here](https://www.pjrc.com/store/ic_mkl02.html). I was quite disappointed when I ran across this though I can understand why this code isn't released. It's the secret sauce that enables arduino compatibility.
 
+The [littlehelper](http://www.appfruits.com/2015/12/little-helper/) is an awesome example of a custom teensy based project. It even has an ipod like scroll wheel, a battery indicator, and the ability to power the device on / off at the press of a button!
+
 Note the "future debug enable" section of the page on the [mk102](https://www.pjrc.com/store/ic_mkl02.html). It looks like Paul is intending to make it easier to use JTAG programmers with the Teensy.
 
-In the meantime, an intriguing alternative is to use one of the Freedom evaluation boards. They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components. TODO: Add links and figure out the best place to buy them.
+In the meantime, an intriguing alternative is to use one of the Freedom evaluation boards. They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components.
+
+  * [FRDM-K20D50M](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-the-kinetis-k20-usb-mcus:FRDM-K20D50M) - This has the chip that is the closest to the Teensy, but it is no longer manufactured! It used to run in the $18-$20 range.
+  * [FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F) - Recommended replacement that uses the K22 based microcontroller. Looks to be more expensive at $30+.
+  * [FRDM-K64](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus:FRDM-K64F) Recommended replacement that uses the K64 based microcontroller. Looks to run [$35](https://www.element14.com/community/docs/DOC-65944/l/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus#overview).
+
+Note: Older revisions of the firmware require an old version of Windows in order to update to a version that supports Linux and new Windows releases. [Here](https://www.element14.com/community/docs/DOC-65460/l/opensda-update-instructions-for-freescale-freedom-development-boards-for-windows-81-and-linux) is an article on the process.
+
+So, which to choose? TODO: Compare the processors to see what to watch out for if I want to preserve compatibility with the Teensy 3.1.
 
 ### RPi
 
