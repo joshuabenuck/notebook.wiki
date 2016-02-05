@@ -6,6 +6,7 @@ Welcome to the notebook wiki!
 - [[python]] - python cheatsheet
 - [[shell]] - shell tips and tricks
 - [[usb]] - USB APIs and specifications
+- [[jtag]] - Research into JTAG and whether it is supported by BBB, RPi, and Teensy
 
 Tools to investigate:
 
