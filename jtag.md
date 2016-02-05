@@ -1,0 +1,43 @@
+## Why JTAG?
+
+Because it is cool?
+
+JTAG allows you to single step code running directly on the processor. It also allows you to peek into memory locations, set breakpoints, modify code on the fly, and other black magic.
+
+## How can I use it?
+
+You need your device to expose JTAG pins and then you need to attach a JTAG adapter to those pins. [This](https://www.adafruit.com/products/1369) SEGGER J-Link sold by Adafruit is the one I've been considering. It's cheap at $70 (non-commercial, education use only!).
+
+## Is it supported?
+
+The short answer is "short of".
+
+### Teensy
+
+I was initially intending to get a JTAG programmer for my Teensy 3.1 as it could help with working on a USB host implementation.
+
+Here are the challenges:
+
+1. It requires [soldering](http://mcuoneclipse.com/2014/08/09/hacking-the-teensy-v3-1-for-swd-debugging/) directly to pins on the CPU. Though finding a tool like [this](http://www.hobbyking.com/hobbyking/store/__27195__Atmel_Atmega_Socket_Firmware_Flashing_Tool.html) would eliminate that requirement.
+2. You also either need to cut two traces on the board or you need to find a way to pull a reset signal on the secondary MCU down to ground (see the comments section for the latter technique).
+
+What? Secondary MCU? Yes, the Teensy has a secondary MCU which contains the bootloader which is CLOSED SOURCE! You can buy a preprogrammed chip from PJRC [here](https://www.pjrc.com/store/ic_mini54_tqfp.html) or for newer designs [here](https://www.pjrc.com/store/ic_mkl02.html). I was quite disappointed when I ran across this though I can understand why this code isn't released. It's the secret sauce that enables arduino compatibility.
+
+Note the "future debug enable" section of the page on the [mk102](https://www.pjrc.com/store/ic_mkl02.html). It looks like Paul is intending to make it easier to use JTAG programmers with the Teensy.
+
+In the meantime, an intriguing alternative is to use one of the Freedom evaluation boards. They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components. TODO: Add links and figure out the best place to buy them.
+
+### RPi
+
+The RPi doesn't look like it requires hardware modification to actually use JTAG, but [this technique](http://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/) requires that you hack a cable. It includes warnings about the potential to damage things if not hooked up correctly.
+
+### BBB
+
+This BeagleBone supports it the best of the three, but the easiest way to add it involves a $39 adapter which then forever increases the height of the board.
+
+  * [Adapter](http://www.tincantools.com/JTAG/BeagleBone-Black-JTAG-Adapter-Kit.html) - Here's the store link.
+  * [Manual](http://www.tincantools.com/wiki/Flyswatter2_BeagleBone_Black_How_To#Connecting_the_Flyswatter2_to_the_BeagleBone_Black) - And the manual. The pictures show pretty vividly that you only want to do this if absolutely required and that your final project will need to use a separate BBB. In other words, this is for development only.
+
+## Conclusion
+
+My conclusion is that using JTAG on these boards should only be done if you cannot find another way to achieve your goals. It is fairly expensive even with an EDU JTAG adapter and it either modifies your board or runs the risk of destroying it.
