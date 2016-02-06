@@ -13,7 +13,7 @@ You need your device to expose JTAG pins and then you need to attach a JTAG adap
 
 ## Is it supported?
 
-The short answer is "short of".
+The short answer is "sort of".
 
 ### Teensy
 
@@ -35,6 +35,8 @@ In the meantime, an intriguing alternative is to use one of the Freedom evaluati
   * [FRDM-K20D50M](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-the-kinetis-k20-usb-mcus:FRDM-K20D50M) - This has the chip that is the closest to the Teensy, but it is no longer manufactured! It used to run in the $18-$20 range.
   * [FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F) - Recommended replacement that uses the K22 based microcontroller. Looks to be more expensive at $30+.
   * [FRDM-K64](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus:FRDM-K64F) Recommended replacement that uses the K64 based microcontroller. Looks to run [$35](https://www.element14.com/community/docs/DOC-65944/l/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus#overview).
+
+An interesting property of this design is that it supports arduino shields and has a separate programming port which will make USB host development much easier.
 
 Note: Older revisions of the firmware require an old version of Windows in order to update to a version that supports Linux and new Windows releases. [Here](https://www.element14.com/community/docs/DOC-65460/l/opensda-update-instructions-for-freescale-freedom-development-boards-for-windows-81-and-linux) is an article on the process.
 
