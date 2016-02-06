@@ -32,9 +32,11 @@ Note the "future debug enable" section of the page on the [mk102](https://www.pj
 
 In the meantime, an intriguing alternative is to use one of the Freedom evaluation boards. They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components.
 
-  * [FRDM-K20D50M](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-the-kinetis-k20-usb-mcus:FRDM-K20D50M) - This has the chip that is the closest to the Teensy, but it is no longer manufactured! It used to run in the $18-$20 range.
-  * [FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F) - Recommended replacement that uses the K22 based microcontroller. Looks to be more expensive at $30+.
-  * [FRDM-K64](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus:FRDM-K64F) Recommended replacement that uses the K64 based microcontroller. Looks to run [$35](https://www.element14.com/community/docs/DOC-65944/l/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus#overview).
+| Model | Cost | Status | Features | Notes |
+|-------|------|--------|----------|-------|
+| [FRDM-K20D50M](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-the-kinetis-k20-usb-mcus:FRDM-K20D50M) | $18-$20 | K20 Based / EOL | Touch / Accel / LED / Buttons | Closest to Teensy |
+| [FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F) | $30 | K22 Based | Accel / LED / Buttons | Optional micro SD slot |
+| [FRDM-K64](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus:FRDM-K64F) | [$35](https://www.element14.com/community/docs/DOC-65944/l/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus#overview) | K64 Based | Accel / LED / Ethernet / Micro SD | |
 
 An interesting property of this design is that it supports arduino shields and has a separate programming port which will make USB host development much easier.
 
