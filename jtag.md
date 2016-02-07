@@ -45,7 +45,7 @@ Note: Older revisions of the firmware require an old version of Windows in order
 
 So, which to choose? All of the processors in the K and L families seem to support USB on-the-go so any should work for my purposes. Only the K64F and the K22F support OpenSDAv2+. The K64F has an ethernet connection which is a bit bulky for my immediate project. The locked / closed source nature of v1 makes me wary. The KL26z, KL27z, or KL46z are the v1 boards that interest me (and are $9+ cheaper).
 
-| Digikey | Quantity | Cost |
+| Digikey | Quantity | Unit Cost |
 |---------|----------|------|
 | [FRDM-K22F-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388475&uq=635903819463655367) | 1 | $29 |
 | [FRDM-KL26Z-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388516&uq=635903819463655367) | 1 | $20 |
