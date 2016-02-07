@@ -50,7 +50,7 @@ So, which to choose? All of the processors in the K and L families seem to suppo
 | [FRDM-K22F-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388475&uq=635903819463655367) | 1 | $29 |
 | [FRDM-KL26Z-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388516&uq=635903819463655367) | 1 | $20 |
 | [S7074-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388529&uq=635903819463665362) | 1 | $0.98 |
-| [S7076-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388553&uq=635903819463665362) | 2 | $2.46 |
+| [S7076-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388553&uq=635903819463665362) | 2 | $1.23 |
 | [S7078-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388559&uq=635903819463665362) | 1 | $1.42 |
 
 ### RPi
