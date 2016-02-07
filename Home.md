@@ -12,6 +12,7 @@ Projects:
 
 Hardware research:
 
+- [[beagleanalyzer]] - Information on the Beagle USB Protocol Analyzer and its associated API.
 - [[usb]] - USB APIs and specifications
 - [[jtag]] - Research into JTAG and whether it is supported by BBB, RPi, and Teensy
 
