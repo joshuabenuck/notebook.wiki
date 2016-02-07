@@ -30,7 +30,7 @@ The [littlehelper](http://www.appfruits.com/2015/12/little-helper/) is an awesom
 
 Note the "future debug enable" section of the page on the [mk102](https://www.pjrc.com/store/ic_mkl02.html). It looks like Paul is intending to make it easier to use JTAG programmers with the Teensy.
 
-In the meantime, an intriguing alternative is to use one of the [Freedom development boards](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards:FREDEVPLA?tid=vanFREEDOM). They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components. [This](https://www.element14.com/community/docs/DOC-53804/l/review-for-frdm-k20d50m-the-first-freescale-freedom-board-for-the-kinetis-k-mcus-serie-arm-cortex-m4) describes the now discontinued K20 based model, but it worth a read.
+In the meantime, an intriguing alternative is to use one of the [Freedom development boards](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards:FREDEVPLA?tid=vanFREEDOM). They cost about as much as a Teensy, but are larger, don't use quite the same chip, and contain extra components. [Here is a beginner's guide](https://www.element14.com/community/docs/DOC-68209/l/read-me-first-freedom-beginners-guide) that provides a good overview of the series. [This](https://www.element14.com/community/docs/DOC-53804/l/review-for-frdm-k20d50m-the-first-freescale-freedom-board-for-the-kinetis-k-mcus-serie-arm-cortex-m4) describes the now discontinued K20 based model, but it worth a read.
 
 | Model | Cost | Status | Features | Notes |
 |-------|------|--------|----------|-------|
