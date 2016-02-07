@@ -43,7 +43,15 @@ An interesting property of this design is that it supports arduino shields and h
 
 Note: Older revisions of the firmware require an old version of Windows in order to update to a version that supports Linux and new Windows releases. [Here](https://www.element14.com/community/docs/DOC-65460/l/opensda-update-instructions-for-freescale-freedom-development-boards-for-windows-81-and-linux) is an article on the process.
 
-So, which to choose? TODO: Compare the processors to see what to watch out for if I want to preserve compatibility with the Teensy 3.1.
+So, which to choose? All of the processors in the K and L families seem to support USB on-the-go so any should work for my purposes. Only the K64F and the K22F support OpenSDAv2+. The K64F has an ethernet connection which is a bit bulky for my immediate project. The locked / closed source nature of v1 makes me wary. The KL26z, KL27z, or KL46z are the v1 boards that interest me (and are $9+ cheaper).
+
+| Digikey | Quantity | Cost |
+|---------|----------|------|
+| [FRDM-K22F-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388475&uq=635903819463655367) | 1 | $29 |
+| [FRDM-KL26Z-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388516&uq=635903819463655367) | 1 | $20 |
+| [S7074-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388529&uq=635903819463665362) | 1 | $0.98 |
+| [S7076-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388553&uq=635903819463665362) | 2 | $2.46 |
+| [S7078-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=189388559&uq=635903819463665362) | 1 | $1.42 |
 
 ### RPi
 
