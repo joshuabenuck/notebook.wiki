@@ -7,6 +7,7 @@ Projects:
 | [[childtimer]] | Idea Phase | On a wishlist | A neopixel / particle core based light ring w/ a web interface and sounds. |
 | [[geocacher]] | Idea Phase | Most of them | A hand held GPS unit specifically designed for family geocache runs. |
 | [[hidhostrelay]] | Idea Phase | Sort of | An embedded USB host functional enough to relay packets to a remote system. |
+| [[printer]] | Implementation Phase | Ordered | 3d Printer upgrades to improve the quality and reliability of my MakerFarm i3v |
 
 [[Contributions]]: A place to track ideas for possible open source project contributions.
 
