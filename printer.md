@@ -4,11 +4,13 @@ My printer doesn't get as much use as it could due to some reliability and quali
 
 #### Extruder replacement
 
-Go from an extruder with printed parts to a direct drive all metal extruder.
+Go from an extruder with printed parts to a direct drive [all metal extruder](http://www.makerfarm.com/index.php/extruders/bulldog-lite-extruder-for-1-75mm-filament.html).
 
 #### Print bed replacement
 
-Go from a birch wood heated bed to an aluminum one.
+Go from a birch wood heated bed to an [aluminum one](http://www.makerfarm.com/index.php/heat-beds/aluminum-i3v-heat-bed-mounts.html).
+[Pegasus Build Instructions](https://drive.google.com/file/d/0B80A_woXoRWdMkhVUWs5WXVyZW8/view)
+[i3v Build Instructions](https://drive.google.com/file/d/0B80A_woXoRWdQXRtazhsR1ltUE0/view)
 
 #### Z End Stop Replacement
 
