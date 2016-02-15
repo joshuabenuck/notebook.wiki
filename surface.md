@@ -11,3 +11,5 @@ Random notes:
 * [Ubuntu bug](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1449438) about adapter not working.
 * [Disabling IPv6](http://askubuntu.com/questions/440649/how-to-disable-ipv6-in-ubuntu-14-04) sometimes helps with odd name resolution problems under Ubuntu on my home network.
 * [Forum post](http://ubuntuforums.org/showthread.php?t=2291388) on the wifi adapter issue.
+* To boot from a grub commandline: set root=(hd0,gpt2); chainloader (${root})/efi/Microsoft/Boot/bootmgwfw.efi
+* grub> ls (hd0,gpt2)/
