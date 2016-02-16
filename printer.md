@@ -16,7 +16,7 @@ Those changes are lost on a hard drive somewhere if I even still have them. Chan
 
 Unfortunately, the zip file from MakerFarm doesn't contain any indication of the git revision that was used as its base.
 
-I wrote a quick python script that diffed Configuration.h from the MakerFarm download with those in different revisions on the 1.0.x branch of Marlin. My hope is that this will give me a reasonable number of differences to grok. These changes will then manually need to be applied on the tip of the Marlin source.
+I wrote a quick [python script](https://github.com/joshuabenuck/notebook/blob/master/findthatrev.py) that diffed Configuration.h from the MakerFarm download with those in different revisions on the 1.0.x branch of Marlin. My hope is that this will give me a reasonable number of differences to grok. These changes will then manually need to be applied on the tip of the Marlin source.
 
 There may be an easier way to a) get the git revision info or b) modify the Marlin tip firmware to work with my bot.
 
