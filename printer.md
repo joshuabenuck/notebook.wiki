@@ -20,9 +20,9 @@ I wrote a quick python script that diffed Configuration.h from the MakerFarm dow
 
 There may be an easier way to a) get the git revision info or b) modify the Marlin tip firmware to work with my bot.
 
-That said, 362 revisions back from the latest 1.0.x checkin is revision "92782f9". That's the revision my script says is the closest with only 93 lines different. Down from a high in the 700's.
+That said, 362 revisions back from the latest 1.0.x checkin is revision "92782f9". That's the revision my script says is the closest with only 93 lines different. Down from a high in the 700's. The script looked back 643 revisions before I stopped it as the number was climbing back up (590 at the time).
 
-Next step: Look through the diffs.
+The diffs in this revision look to be solely the ones needed to configure the firmware for the i3v!
 
 #### Extruder replacement
 
