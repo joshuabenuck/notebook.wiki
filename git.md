@@ -11,6 +11,12 @@
     git revert --abort
     git stash save; git stash drop
 
+## Branches
+
+    git checkout -b new_branch_name
+    git branch -D branch_name
+    git push origin --delete i3v-orig
+
 ## Revision checkouts
 
     git revert -n brach_name~revisions_back
