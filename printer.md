@@ -8,6 +8,22 @@ Links to reference in the process:
 * [i3v Build Instructions](https://drive.google.com/file/d/0B80A_woXoRWdQXRtazhsR1ltUE0/view)
 * [Firmware links](https://drive.google.com/file/d/0B80A_woXoRWdWVhMZ1hZVlRiVVE/view)
 
+#### Firmware upgrade
+
+My current firmware is modified to use the pin for the extra extruder as the pin for the X carriage because something is wrong with that port on the RAMPS board (and not the arduino as I tried replacing that).
+
+Those changes are lost on a hard drive somewhere if I even still have them. Changes to the firmware are required to support the extruder and hot end changes. If the Z stop change is to be implemented, the firmware likely needs to be based off of the latest released upstream.
+
+Unfortunately, the zip file from MakerFarm doesn't contain any indication of the git revision that was used as its base.
+
+I wrote a quick python script that diffed Configuration.h from the MakerFarm download with those in different revisions on the 1.0.x branch of Marlin. My hope is that this will give me a reasonable number of differences to grok. These changes will then manually need to be applied on the tip of the Marlin source.
+
+There may be an easier way to a) get the git revision info or b) modify the Marlin tip firmware to work with my bot.
+
+That said, 362 revisions back from the latest 1.0.x checkin is revision "92782f9". That's the revision my script says is the closest with only 93 lines different. Down from a high in the 700's.
+
+Next step: Look through the diffs.
+
 #### Extruder replacement
 
 Go from an extruder with printed parts to a direct drive [all metal extruder](http://www.makerfarm.com/index.php/extruders/bulldog-lite-extruder-for-1-75mm-filament.html). Steps should be set to 107.
