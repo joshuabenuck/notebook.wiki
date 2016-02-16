@@ -27,7 +27,7 @@ The diffs in this revision look to be solely the ones needed to configure the fi
 There are a few revisions at which the config file differs this little so more investigation is needed to narrow down the exact revision number, but I can tell one thing. This version of Marlin is nearly 3 years old!
 
 * [First revision](https://github.com/MarlinFirmware/Marlin/commit/3e9cd334a4354478e04f663693ef8eaa8db7a94a)
-* [Last revision](https://github.com/MarlinFirmware/Marlin/commit/b3ebb71704dcba61d3f1f2c7e5dcc306ff2fcb9c)
+* [Last revision](https://github.com/MarlinFirmware/Marlin/commit/b3ebb71704dcba61d3f1f2c7e5dcc306ff2fcb9c) - This is the revision I believe was used as the basis for the i3v 8" firmware.
 * [Tree view](https://github.com/MarlinFirmware/Marlin/commits/590225b) - Shows view a few commits before.
 
 #### Extruder replacement
