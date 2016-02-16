@@ -30,6 +30,17 @@ There are a few revisions at which the config file differs this little so more i
 * [Last revision](https://github.com/MarlinFirmware/Marlin/commit/b3ebb71704dcba61d3f1f2c7e5dcc306ff2fcb9c) - This is the revision I believe was used as the basis for the i3v 8" firmware.
 * [Tree view](https://github.com/MarlinFirmware/Marlin/commits/590225b) - Shows view a few commits before.
 
+Process:
+
+    Fork Marlin
+    git clone https://github.com/joshuabenuck/Marlin
+    cd Marlin
+    git checkout 1.0.x (may not be necessary)
+    git checkout b3ebb71 (goes into detached head mode)
+    git checkout -b i3v-orig
+    ...
+
+
 #### Extruder replacement
 
 Go from an extruder with printed parts to a direct drive [all metal extruder](http://www.makerfarm.com/index.php/extruders/bulldog-lite-extruder-for-1-75mm-filament.html). Steps should be set to 107.
