@@ -4,6 +4,18 @@
     git commit -m "Commit message"
     git push origin master
 
+## Cleanup
+
+    git clean -df
+    git checkout -- .
+    git revert --abort
+    git stash save; git stash drop
+
+## Revision checkouts
+
+    git revert -n brach_name~revisions_back
+    git checkout branch_name~revisions back (puts you into detached head mode)
+
 ## System Setup
 
 Need to run this on new systems.
