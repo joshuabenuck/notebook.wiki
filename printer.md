@@ -38,8 +38,17 @@ Process:
     git checkout 1.0.x (may not be necessary)
     git checkout b3ebb71 (goes into detached head mode)
     git checkout -b i3v-orig
-    ...
+    cd Marlin
+    copy c:\path\to\orig\* .
+    git add *
+    git commit -m "Copied over the original firmware.... yada yada"
 
+Result: [Diff](https://github.com/joshuabenuck/Marlin/commit/219d2632939a423a9089b295a4d4a30bcf545ce2?diff=unified&w=1) showing the differences between the original Marlin base and the i3v firmware.
+
+Notable differences:
+
+* Thermistor table changes - At first I thought this must have come from another revision, but I haven't been able to find it. I now suspect it was a manual modification.
+* TODO: Fill in more details.
 
 #### Extruder replacement
 
