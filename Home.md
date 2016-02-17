@@ -15,6 +15,7 @@ Hardware research:
 
 - [[beagleanalyzer]] - Information on the Beagle USB Protocol Analyzer and its associated API.
 - [[usb]] - USB APIs and specifications
+- [[k22f]] - Discovered while researching JTAG. Useful USB host development board.
 - [[jtag]] - Research into JTAG and whether it is supported by BBB, RPi, and Teensy
 - [[surface]] - Experience running Linux on a Surface Pro 1.
 
