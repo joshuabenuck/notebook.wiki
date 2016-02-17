@@ -1,0 +1,44 @@
+#### Current Slicer Settings
+
+* Version 15.01 (really wish it didn't install new copies alongside the old ones!)
+* Layer height 0.3
+* Shell thickness 0.8
+* Retraction enabled
+* Bottom / Top thickness 0.8
+* Fill Density 10%
+* Print speed 60 mm/s
+* Printing temperature 198 degrees
+* Bed temperature 70 degrees
+* Filament diameter 1.62
+* Flow 100%
+
+Advanced settings:
+
+* Nozzle size 0.4
+* Retraction speed 15 mm/s
+* Distance 1.5 mm (E3D website suggests that direct drive all metal hotends shouldn't need more than 0.5 - 1.0 mm retraction and that bowden systems should keep it under 2.0 mm. This needs to be adjusted down!)
+* Initial layer thickness 0.2mm
+* Initial layer line width 100%
+* Travel speed 100 mm/s
+* Bottom layer speed 20 mm/s
+* Minimum layer time 5 seconds
+
+#### Next time (aka todo list)
+
+* Replace print cooling fan with one that doesn't have broken blades
+* Install print cooling fan's shroud
+* Test retraction settings via pyramid print
+* Swap to natural PLA filament
+* Research how to install bulldog extruder on an i3v
+* Research how to install E3D v6 on an i3v
+* Start Kitchen Aid repair project
+* Design replacement pin for van sun glasses holder
+
+#### 02/16/16
+
+* Upgraded print bed from birch wood to aluminum.
+* Leveled the bed after the upgrade.
+* Shed is 13 degrees Celsius.
+* Printed fan shroud at 198 degrees Celsius w/ 70 degree bed temp.
+* Used zip ties to secure the printed fan shroud as the screws were not long enough. Luckily, the bottom two screw holes were unused. This should prevent future fan blade breaks.
+* Printed a second fan shroud (May want to lower the z height just a bit across the bed)
