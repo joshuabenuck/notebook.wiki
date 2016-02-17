@@ -58,6 +58,10 @@ Go from an extruder with printed parts to a direct drive [all metal extruder](ht
 
 Go from a birch wood heated bed to an [aluminum one](http://www.makerfarm.com/index.php/heat-beds/aluminum-i3v-heat-bed-mounts.html).
 
+Installation was fairly straightforward. The biggest time sink was having to redo the four screws on the aluminum bed as they don't have enough clearance if you mount them face up as is shown in the pegasus build instructions. They screws need to be oriented as in the original i3v instructions.
+
+Note: I may need to sand the edges of the aluminum build plate. They are fairly sharp!
+
 #### Z End Stop Replacement
 
 Switch to an inductive sensor for the Z end stop in order to decrease how often the bed has to be releveled. Will require a firmware upgrade.
