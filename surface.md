@@ -13,3 +13,4 @@ Random notes:
 * [Forum post](http://ubuntuforums.org/showthread.php?t=2291388) on the wifi adapter issue.
 * To boot from a grub commandline: set root=(hd0,gpt2); chainloader (${root})/efi/Microsoft/Boot/bootmgwfw.efi
 * grub> ls (hd0,gpt2)/
+* [The tool](https://www.boyans.net/dual-boot-repair-windows-10.html) I used to remove grub and restore the normal Windows boot process.
