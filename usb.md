@@ -1,3 +1,8 @@
+### General
+
+  * [Jan Axelson](http://janaxelson.com/) - New location of LakeView Research (LVR) website.
+  * [Debugging USB](http://circuitcellar.com/cc-blog/debugging-usb-firmware/) - Article by Jan Axelson on debugging USB firmware.
+
 ### Linux specific
 
   * [hidapi](http://www.signal11.us/oss/hidapi/) - Linux HID API
