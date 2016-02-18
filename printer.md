@@ -22,6 +22,8 @@ There may be an easier way to a) get the git revision info or b) modify the Marl
 
 That said, 362 revisions back from the latest 1.0.x checkin is revision "92782f9". That's the revision my script says is the closest with only 93 lines different. Down from a high in the 700's. The script looked back 643 revisions before I stopped it as the number was climbing back up (590 at the time).
 
+The diffs in this revision look to be solely the ones needed to configure the firmware for the i3v!
+
 Program output:
 
     Previous HEAD position was 92782f9... Merge pull request #1 from illuminarti/Fix
@@ -108,8 +110,6 @@ Program output:
     HEAD is now at 5e2abfc... Merge pull request #391 from STB3/Marlin_with_SD-Card_
     Change_Menu
     Low was at 362 with 93 lines different.
-
-The diffs in this revision look to be solely the ones needed to configure the firmware for the i3v!
 
 There are a few revisions at which the config file differs this little so more investigation is needed to narrow down the exact revision number, but I can tell one thing. This version of Marlin is nearly 3 years old!
 
