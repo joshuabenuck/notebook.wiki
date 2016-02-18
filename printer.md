@@ -22,6 +22,93 @@ There may be an easier way to a) get the git revision info or b) modify the Marl
 
 That said, 362 revisions back from the latest 1.0.x checkin is revision "92782f9". That's the revision my script says is the closest with only 93 lines different. Down from a high in the 700's. The script looked back 643 revisions before I stopped it as the number was climbing back up (590 at the time).
 
+Program output:
+
+    Previous HEAD position was 92782f9... Merge pull request #1 from illuminarti/Fix
+    _E_Speed
+    HEAD is now at 1f74ef4... Merge pull request #441 from bkpsu/Marlin_v1
+    350: 126
+    Previous HEAD position was 1f74ef4... Merge pull request #441 from bkpsu/Marlin_
+    v1
+    HEAD is now at 038d405... Corrected #endif in language.h
+    351: 126
+    Previous HEAD position was 038d405... Corrected #endif in language.h
+    HEAD is now at 2438b34... Merge pull request #439 from STB3/Marlin-language.h-re
+    pair
+    352: 126
+    Previous HEAD position was 2438b34... Merge pull request #439 from STB3/Marlin-l
+    anguage.h-repair
+    HEAD is now at 7f62246... Merge pull request #425 from kefir-/m928_logging
+    353: 126
+    Previous HEAD position was 7f62246... Merge pull request #425 from kefir-/m928_l
+    ogging
+    HEAD is now at 8686792... Merge pull request #434 from DDRBoxman/Marlin_v1
+    354: 126
+    Previous HEAD position was 8686792... Merge pull request #434 from DDRBoxman/Mar
+    lin_v1
+    HEAD is now at 9a38cad... Merge pull request #430 from STB3/GLCD_128x64_dots
+    355: 126
+    Previous HEAD position was 9a38cad... Merge pull request #430 from STB3/GLCD_128
+    x64_dots
+    HEAD is now at 7a5c474... Update Configuration.h
+    356: 126
+    Previous HEAD position was 7a5c474... Update Configuration.h
+    HEAD is now at 9f2862c... Merge pull request #414 from whosawhatsis/Marlin_v1
+    357: 120
+    Previous HEAD position was 9f2862c... Merge pull request #414 from whosawhatsis/
+    Marlin_v1
+    HEAD is now at 9fb8bd5... Merge pull request #433 from whosawhatsis/bang-mode
+    358: 120
+    Previous HEAD position was 9fb8bd5... Merge pull request #433 from whosawhatsis/
+    bang-mode
+    HEAD is now at aa816ee... Merge pull request #432 from blddk/Marlin_v1
+    359: 115
+    Previous HEAD position was aa816ee... Merge pull request #432 from blddk/Marlin_
+    v1
+    HEAD is now at 590225b... Merge pull request #428 from ryanturner/Marlin_v1
+    360: 113
+    Previous HEAD position was 590225b... Merge pull request #428 from ryanturner/Ma
+    rlin_v1
+    HEAD is now at d6ce63c... Merge pull request #411 from STB3/Marlin_w_STB_Board_s
+    upport
+    361: 113
+    Previous HEAD position was d6ce63c... Merge pull request #411 from STB3/Marlin_w
+    _STB_Board_support
+    HEAD is now at 92782f9... Merge pull request #1 from illuminarti/Fix_E_Speed
+    362: 93
+    Previous HEAD position was 92782f9... Merge pull request #1 from illuminarti/Fix
+    _E_Speed
+    HEAD is now at b3ebb71... Merge pull request #408 from STB3/Marlin_with_ATmega12
+    84p_Sanguino_on_023_support
+    363: 93
+    Previous HEAD position was b3ebb71... Merge pull request #408 from STB3/Marlin_w
+    ith_ATmega1284p_Sanguino_on_023_support
+    HEAD is now at 4eb81a6... Only compile the new extruder offset code if you have
+    multiple extruders.
+    364: 93
+    Previous HEAD position was 4eb81a6... Only compile the new extruder offset code
+    if you have multiple extruders.
+    HEAD is now at 3e9cd33... Merge pull request #383 from dob71/jeff
+    365: 93
+    Previous HEAD position was 3e9cd33... Merge pull request #383 from dob71/jeff
+    HEAD is now at de3dec7... Also show the tune menu when USB printing.
+    366: 103
+    Previous HEAD position was de3dec7... Also show the tune menu when USB printing.    
+    HEAD is now at 63da4dc... Merge pull request #398 from DanieleSdei/Marlin_v1
+    367: 103
+    Previous HEAD position was 63da4dc... Merge pull request #398 from DanieleSdei/M
+    arlin_v1
+    HEAD is now at 7eb9811... Merge pull request #397 from codenamepawel/patch-1
+    368: 103
+    Previous HEAD position was 7eb9811... Merge pull request #397 from codenamepawel
+    /patch-1
+    HEAD is now at 2f60e32... Fixed #394
+    369: 103
+    Previous HEAD position was 2f60e32... Fixed #394
+    HEAD is now at 5e2abfc... Merge pull request #391 from STB3/Marlin_with_SD-Card_
+    Change_Menu
+    Low was at 362 with 93 lines different.
+
 The diffs in this revision look to be solely the ones needed to configure the firmware for the i3v!
 
 There are a few revisions at which the config file differs this little so more investigation is needed to narrow down the exact revision number, but I can tell one thing. This version of Marlin is nearly 3 years old!
