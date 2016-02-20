@@ -36,6 +36,7 @@ Advanced settings:
 
 #### 02/18/16
 
+* Shed is at 8 degrees
 * Changed filament diameter to 1.60 from 1.62. Blobbing increased.
 * Decreased temp from 198 to 196, believe drooping decreased.
 * Corners are still too thick.
@@ -44,6 +45,7 @@ Advanced settings:
 
 #### 02/17/16
 
+* Shed is at 13 degrees
 * No retraction issues when reducing to 0.5mm!
 * A little blobbing / drooping when printing pyramid.
 
