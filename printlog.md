@@ -40,8 +40,9 @@ Advanced settings:
 * Changed filament diameter to 1.60 from 1.62. Blobbing increased.
 * Decreased temp from 198 to 196, believe drooping decreased.
 * Corners are still too thick.
-* Printing with a 150% extrusion width for the first layer resulted in...
-* Printing with a 1.64 mm filament diameter resulted in...
+* Printing with a 150% extrusion width for the first layer resulted in much stronger bed adhesion and a smoother bottom layer.
+* Printing with a 1.64 mm filament diameter resulted in less blobbing.
+* Printing with Cura 15.04.4 instead of 15.01 resulted in...
 
 #### 02/17/16
 
