@@ -17,7 +17,7 @@ Advanced settings:
 * Nozzle size 0.4
 * Retraction speed 15 mm/s
 * Distance 1.5 mm (E3D website suggests that direct drive all metal hotends shouldn't need more than 0.5 - 1.0 mm retraction and that bowden systems should keep it under 2.0 mm. This needs to be adjusted down!)
-* Initial layer thickness 0.2mm
+* Initial layer thickness 0.0mm (changed from 0.2 on 02/17/16)
 * Initial layer line width 100%
 * Travel speed 100 mm/s
 * Bottom layer speed 20 mm/s
@@ -33,6 +33,19 @@ Advanced settings:
 * Research how to install E3D v6 on an i3v
 * Start Kitchen Aid repair project
 * Design replacement pin for van sun glasses holder
+
+#### 02/18/16
+
+* Changed filament diameter to 1.60 from 1.62. Blobbing increased.
+* Decreased temp from 198 to 196, believe drooping decreased.
+* Corners are still too thick.
+* Printing with a 150% extrusion width for the first layer resulted in...
+* Printing with a 1.64 mm filament diameter resulted in...
+
+#### 02/17/16
+
+* No retraction issues when reducing to 0.5mm!
+* A little blobbing / drooping when printing pyramid.
 
 #### 02/16/16
 
