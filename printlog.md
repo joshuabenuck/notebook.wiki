@@ -39,6 +39,9 @@ Advanced settings:
 * Shed started at 9 degrees. Have a small heater running to help prevent further drops in temp.
 * Firmware successfully upgraded to latest 1.0.x code!
 * Print quality using new firmware is about the same. Still has blobbing along the Z axis. Going to attempt to use the default acceleration values from Marlin instead of the custom ones in the i3v firmware.
+* Changing the acceleration values did not help. Had to tweak the Marlin ones to even get the z axis to move.
+* The LCD output was corrupted part way through the last print. Could that have anything to do with the different acceleration values? That seems hard to believe.
+* Next step, change the acceleration values back and print a mount for the bulldog lite that will work with the E3D hotend.
 
 #### 02/18/16
 
