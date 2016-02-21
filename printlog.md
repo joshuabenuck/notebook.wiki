@@ -34,6 +34,12 @@ Advanced settings:
 * Start Kitchen Aid repair project
 * Design replacement pin for van sun glasses holder
 
+### 02/19/16
+
+* Shed started at 9 degrees. Have a small heater running to help prevent further drops in temp.
+* Firmware successfully upgraded to latest 1.0.x code!
+* Print quality using new firmware is about the same. Still has blobbing along the Z axis. Going to attempt to use the default acceleration values from Marlin instead of the custom ones in the i3v firmware.
+
 #### 02/18/16
 
 * Shed is at 8 degrees
@@ -42,7 +48,7 @@ Advanced settings:
 * Corners are still too thick.
 * Printing with a 150% extrusion width for the first layer resulted in much stronger bed adhesion and a smoother bottom layer.
 * Printing with a 1.64 mm filament diameter resulted in less blobbing.
-* Printing with Cura 15.04.4 instead of 15.01 resulted in...
+* Printing with Cura 15.04.4 instead of 15.01 resulted in negligible improvements. Left default travel speed of 150mm with no ill effects observed. 
 
 #### 02/17/16
 
