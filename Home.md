@@ -9,6 +9,7 @@ Projects:
 | [[hidhostrelay]] | Idea Phase | Sort of | An embedded USB host functional enough to relay packets to a remote system. |
 | [[printer]] | Implementation Phase | Ordered | 3d Printer upgrades to improve the quality and reliability of my MakerFarm i3v |
 | [[portable-sbc]] | Idea Phase | Very few | What would it take to create a portable single board computer? |
+| [[self-balancing]] | Idea Phase | Most? | Self-balancing robot that navigates via vision. |
 
 Continual projects:
 
