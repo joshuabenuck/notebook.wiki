@@ -142,6 +142,9 @@ Notable differences:
 Go from an extruder with printed parts to a direct drive [all metal extruder](http://www.makerfarm.com/index.php/extruders/bulldog-lite-extruder-for-1-75mm-filament.html). Steps should be set to 107.
 
 To install the Bulldog Lite, I had to drill two extra holes in my X carriage and buy two one inch 3mm screws with hex ends. The current on the extruder stepper driver had to be increased to stop the motor from skipping steps (and 'tocking'). [This thread](http://3dprintboard.com/archive/index.php/t-14344.html) has some good advice for problems such as this.
+
+[Post](http://forum.reprapdiscount.com/threads/various-carriages-for-bulldog-extruder-with-integrated-fan.1135/) with mounts for various hotends.
+
 #### Print bed replacement
 
 Go from a birch wood heated bed to an [aluminum one](http://www.makerfarm.com/index.php/heat-beds/aluminum-i3v-heat-bed-mounts.html).
