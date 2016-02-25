@@ -141,6 +141,7 @@ Notable differences:
 
 Go from an extruder with printed parts to a direct drive [all metal extruder](http://www.makerfarm.com/index.php/extruders/bulldog-lite-extruder-for-1-75mm-filament.html). Steps should be set to 107.
 
+To install the Bulldog Lite, I had to drill two extra holes in my X carriage and buy two one inch 3mm screws with hex ends. The current on the extruder stepper driver had to be increased to stop the motor from skipping steps (and 'tocking'). [This thread](http://3dprintboard.com/archive/index.php/t-14344.html) has some good advice for problems such as this.
 #### Print bed replacement
 
 Go from a birch wood heated bed to an [aluminum one](http://www.makerfarm.com/index.php/heat-beds/aluminum-i3v-heat-bed-mounts.html).
@@ -156,6 +157,10 @@ Switch to an inductive sensor for the Z end stop in order to decrease how often 
 #### Hot end replacement
 
 Go from a hexagon to an E3D v6. May need to print an adapter. Requires a firmware upgrade. Thermistor goes from 6 to 5.
+
+E3D documentation stated to cut the thermistor sleeve to 35 mm each, but there was enough to do more. I ended up unnecessarily trimming the thermistor wires as a result. It works, but next time, I'll just split the sleeving in half.
+
+I bought a wooden adapter for the E3D v6. This enabled me to install it with minimal printer modifications.
 
 #### Print Cooling
 
