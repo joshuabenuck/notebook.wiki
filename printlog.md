@@ -34,6 +34,11 @@ Advanced settings:
 * Start Kitchen Aid repair project
 * Design replacement pin for van sun glasses holder
 
+### 02/27/16
+
+* Printing a replacement disc for a shooter on a robot my kids have. First prints were 0.5 mm which made a surprising impact on the frequency of jams. Printing 1 mm larger seems to have helped.
+* Having a lot of blobbing on layer changes. Experimenting with disabling retraction and using a 0.2 mm instead of a 0.3 mm layer height which seems to help. Just read a note in Cura that says that on an Ultimaker the largest layer height they recommend is 0.25 mm and that it is consider to be low quality. Looks like my default of 0.3 mm is behind the times!
+
 ### 02/19/16
 
 * Shed started at 9 degrees. Have a small heater running to help prevent further drops in temp.
