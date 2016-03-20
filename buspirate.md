@@ -5,6 +5,9 @@ The Bus Pirate is a tool that can be used to speak several common serial protoco
 This puts owners of the older version is a bit of a confusing spot as SparkFun has a [great intro tutorial](https://learn.sparkfun.com/tutorials/bus-pirate-v36a-hookup-guide?utm_source=ProdPg&utm_medium=Button&utm_campaign=BPirate&_ga=1.238987395.288827133.1458083445) on v3.6a. Unfortunately, that means the nifty cabling diagram has to be largely ignored. Inlined is an older cabling diagram which does the job well enough.
 
 ![Bus Pirate v3 Pinout](https://antibore.files.wordpress.com/2011/06/buspirate.png?w=595)
+![Bus Pirate v3 Pinout](http://dangerousprototypes.com/docs/images/e/ee/Sparkfun-cable.png)
+
+[Official page](http://dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) for pin outs.
 
 ### Tutorials
 
