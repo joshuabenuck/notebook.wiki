@@ -26,6 +26,10 @@ Hardware research:
 - [[buspirate]] - Documentation on a v3 bus pirate.
 - [[tessel]] - Info about tessel v1.
 
+Protocol research:
+
+- [[bluetooth]] - Info on the various versions and APIs to use to talk to bluetooth devices.
+
 Program cheat sheets:
 
 - [[git]] - Documentation on useful git commands.
