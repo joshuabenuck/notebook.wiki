@@ -37,6 +37,7 @@ Program cheat sheets:
 - [[tmux]] - tmux cheatsheet
 - [[python]] - python cheatsheet
 - [[shell]] - shell tips and tricks
+- [[node]] - node and npm info
 
 Tools to investigate:
 
