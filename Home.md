@@ -24,6 +24,7 @@ Hardware research:
 - [[jtag]] - Research into JTAG and whether it is supported by BBB, RPi, and Teensy
 - [[surface]] - Experience running Linux on a Surface Pro 1.
 - [[buspirate]] - Documentation on a v3 bus pirate.
+- [[tessel]] - Info about tessel v1.
 
 Program cheat sheets:
 
