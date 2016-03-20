@@ -23,6 +23,7 @@ Hardware research:
 - [[k22f]] - Discovered while researching JTAG. Useful USB host development board.
 - [[jtag]] - Research into JTAG and whether it is supported by BBB, RPi, and Teensy
 - [[surface]] - Experience running Linux on a Surface Pro 1.
+- [[buspirate]] - Documentation on a v3 bus pirate.
 
 Program cheat sheets:
 
