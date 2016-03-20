@@ -5,6 +5,7 @@ Tessel is an interesting open source hardware project. It is programmed in JavaS
 ### Resources
 
 * [v1 docs](https://github.com/tessel/t1-docs)
+* [v1 open source](https://tessel.io/opensource) - Contains links to schematics.
 * [v1 firmware](https://github.com/tessel/t1-firmware)
 * [Atmel ATTiny](http://www.atmel.com/images/doc8006.pdf) doc.
 * [IR Module](https://github.com/tessel/ir-attx4) repo.
