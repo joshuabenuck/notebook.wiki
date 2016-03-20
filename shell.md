@@ -31,6 +31,10 @@
 
   * sed, awk
 
+### System Startup
+
+  * [Where does systemd put its logs?](https://wiki.archlinux.org/index.php/systemd#Journal)
+
 ### Run a command periodically
 
   * watch - will run a command after a given number of seconds
