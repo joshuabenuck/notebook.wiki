@@ -2,6 +2,13 @@
 
 Tessel is an interesting open source hardware project. It is programmed in JavaScript. In v1, they compile that down to Lua. In v2, they directly run node and also add support for USB ports.
 
+### Resources
+
+* [v1 docs](https://github.com/tessel/t1-docs)
+* [v1 firmware](https://github.com/tessel/t1-firmware)
+* [Atmel ATTiny](http://www.atmel.com/images/doc8006.pdf) doc.
+* [IR Module](https://github.com/tessel/ir-attx4) repo.
+
 ### v1 Status
 
 v1 is [no longer supported](https://forums.tessel.io/t/tessel-1-ambient-attx4-error-invalid-response-from-crc-check/2156/15).
@@ -25,9 +32,4 @@ Unfortunately, the IR and Ambient modules are broken running the latest code. I 
 > -Jon
 
 This has me considering use of my [[buspirate]] to directly interface with the module as it appears to run an attiny uC.
-
-### Resources
-
-* [Atmel ATTiny](http://www.atmel.com/images/doc8006.pdf) doc.
-* [IR Module](https://github.com/tessel/ir-attx4) repo.
 
