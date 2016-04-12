@@ -25,14 +25,18 @@ Advanced settings:
 
 #### Next time (aka todo list)
 
-* Replace print cooling fan with one that doesn't have broken blades
-* Install print cooling fan's shroud
-* Test retraction settings via pyramid print
-* Swap to natural PLA filament
-* Research how to install bulldog extruder on an i3v
-* Research how to install E3D v6 on an i3v
 * Start Kitchen Aid repair project
 * Design replacement pin for van sun glasses holder
+* Print replacement pi grrl top plate
+* Print in semi-flex
+
+### 04/11/16
+* It's been a while since the last update.
+* Have printed boxes in natural PLA at 195. Seems to be the best temp. Much lower and the filament strips.
+* E3D v6 has been installed. Initial install led to some wiggling of the print head.
+* Ended up designing a small spacer to fill the gap and eliminate the wiggle. Wish I had recorded which one fit.
+* Bulldog extruder also installed. Required drilling two holes in the x carriage.
+* This setup doesn't have a print cooling fan. I'm not sure how to mount one.
 
 ### 02/27/16
 
