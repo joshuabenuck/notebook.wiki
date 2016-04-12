@@ -37,6 +37,7 @@ Advanced settings:
 * Ended up designing a small spacer to fill the gap and eliminate the wiggle. Wish I had recorded which one fit.
 * Bulldog extruder also installed. Required drilling two holes in the x carriage.
 * This setup doesn't have a print cooling fan. I'm not sure how to mount one.
+* 80mm box printed at 0.8 shell thickness and 0.8 bottom/top thickness. 60 mm/s, 195 c, 70 c bed, 1.72 mm filament diameter (natural pla)
 
 ### 02/27/16
 
