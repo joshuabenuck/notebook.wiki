@@ -5,6 +5,7 @@
 * Bottom buttons don't always trigger / sometimes stick
 * Right arrow doesn't always trigger
 * Occasional chirping from speakers
+* Using wheezy instead of a jessie based image
 
 ### Theme
 
@@ -22,4 +23,8 @@
 
 #### [WebFoot Games](http://www.webfootgames.com/pi/)
 
-* gfff
+* These appear to require glibc 2.17 which is on Jessie. Wheezy uses 2.13.
+
+### Jessie Upgrade
+
+* [Adafruit guide](https://learn.adafruit.com/pocket-pigrrl/software) to the original wheezy based install. Should be usable to create a jessie based build.
