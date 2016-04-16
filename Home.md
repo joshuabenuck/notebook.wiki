@@ -4,6 +4,7 @@ Projects:
 
 | Project | Stage | Parts Owned | Description |
 |---------|-------|-------------|-------------|
+| [[pigrrl]] | Working | All | Pocket PiGrrl build. Working on software side / tweaks to physical build. |
 | [[childtimer]] | Idea Phase | On a wishlist | A neopixel / particle core based light ring w/ a web interface and sounds. |
 | [[geocacher]] | Idea Phase | Most of them | A hand held GPS unit specifically designed for family geocache runs. |
 | [[hidhostrelay]] | Idea Phase | Sort of | An embedded USB host functional enough to relay packets to a remote system. |
