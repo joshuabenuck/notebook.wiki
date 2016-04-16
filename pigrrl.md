@@ -4,7 +4,7 @@
 
 * Bottom buttons don't always trigger / sometimes stick
 * Right arrow doesn't always trigger
-* Occasional chirping from speakers
+* Occasional [chirping](http://forums.adafruit.com/viewtopic.php?f=8&t=92488&p=474226) from speakers
 * Using wheezy instead of a jessie based image
 
 ### Theme
