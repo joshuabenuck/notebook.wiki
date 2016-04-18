@@ -12,6 +12,11 @@
 * Modified simple theme
 * [Theme documentation](http://aloshi.com/emulationstation)
 
+### Blogs
+
+* [Gaming on the Raspberry Pi](http://dosonthepi.blogspot.co.uk/) - Running DOS games on the pi via emulationstation.
+* [Games List](https://www.raspberrypi.org/forums/viewtopic.php?t=51794) - List of games that run on the pi.
+ 
 ### Games
 
 * Originally designed for emulators
@@ -27,6 +32,21 @@
 * [Thread](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=133603&sid=90fe396b6331d870f83542d33969920a&start=50) with new game announcements.
 * [Page](https://webfootgames.itch.io/) of games w/ screenshots!
 
+#### Directory of games from other sources
+
+* [OpenTyrian](http://dosonthepi.blogspot.co.uk/2015/02/install-opentyrian.html) - I remember playing this when I was younger.
+
+### Emulators
+
+* [rpix86](http://rpix86.patrickaalto.com/) - Apparently faster than dosbox
+
+### glibc 2.17
+
+* [glibc 2.19](http://mirrordirector.raspbian.org/raspbian/pool/main/g/glibc/) binaries are in the raspbian repo.
+* Run "dpkg -x ." to extract
+* [Post](http://stackoverflow.com/questions/33519640/why-i-cannot-override-search-path-of-dynamic-libraries-with-ld-library-path) about how libraries are loaded under Linux. Helped when troubleshooting why my manual copy of glibc 2.19 wasn't being loaded.
+
 ### Jessie Upgrade
 
 * [Adafruit guide](https://learn.adafruit.com/pocket-pigrrl/software) to the original wheezy based install. Should be usable to create a jessie based build.
+* [PiGrrl 2 image](https://learn.adafruit.com/pigrrl-2/software) - I'm curious if this is Jessie based. Unfortunately, there's no high level step by step like the last one.
