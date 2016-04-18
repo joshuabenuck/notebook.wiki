@@ -7,6 +7,11 @@
 * Occasional [chirping](http://forums.adafruit.com/viewtopic.php?f=8&t=92488&p=474226) from speakers
 * Using wheezy instead of a jessie based image
 
+### Hardware
+
+* [Enable touch screen](https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/software-installation) - Turns out the default image doesn't have the touch screen enabled!
+* Default image also had the processor [overclocked](http://elinux.org/RPiconfig) with a value for over_voltage of 6.
+
 ### Theme
 
 * Modified simple theme
@@ -35,6 +40,8 @@
 #### Directory of games from other sources
 
 * [OpenTyrian](http://dosonthepi.blogspot.co.uk/2015/02/install-opentyrian.html) - I remember playing this when I was younger.
+* [RPiMan](http://www.newsdownload.co.uk/pages/RPiPiMan.html) - Pac man look alike written in python.
+* [PacMan](http://pinproject.com/pacman/pacman.htm) - More full featured pac man clone, but runs very slowly on the pi.
 
 ### Emulators
 
