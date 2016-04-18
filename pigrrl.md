@@ -57,3 +57,12 @@
 
 * [Adafruit guide](https://learn.adafruit.com/pocket-pigrrl/software) to the original wheezy based install. Should be usable to create a jessie based build.
 * [PiGrrl 2 image](https://learn.adafruit.com/pigrrl-2/software) - I'm curious if this is Jessie based. Unfortunately, there's no high level step by step like the last one.
+
+### rpi-update / apt-get upgrade
+
+* Do not run either of these commands! It will break your PiTFT! Here's the [official FAQ](https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/faq) on the subject.
+* curl -SLs https://apt.adafruit.com/add | sudo bash; sudo apt-get install adafruit-pitft-helper: Taken from [adafruit](https://blog.adafruit.com/2015/03/09/new-pitft-package-beta-release-now-with-pi-2-support-please-try-it-out/).
+* adafruit-pitft-helper -t 22: Don't say that you want the console to be displayed on the screen. It will cause constant flickering between the console and EmulationStation.
+* There will also be errors showing up about files missing in /opt/vc including one about bcm_host.so or something like that.
+* apt-get install raspberrypi-bootloader=1.20150309-1 libraspberrypi0=1.20150309-1 libraspberrypi0-bin=1.20150309-1 libraspberrypi0-dev=1.20150309-1: Command to fix the display / restore the missing files.
+* 
