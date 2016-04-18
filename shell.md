@@ -44,3 +44,6 @@
 ### Package management
 
   * [SO](http://superuser.com/questions/10997/find-what-package-a-file-belongs-to-in-ubuntu-debian) post on how to find which package installed a given file.
+  * dpkg -x .: Install files from a package to current directory.
+  * apt-cache showpkg <package name>: Show info about a package.
+  * less /var/log/apt/history.log: History of all apt commands run on the system. Useful for troubleshooting what package upgrade broke the system.
