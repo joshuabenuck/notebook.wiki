@@ -4,7 +4,7 @@
 
 * Bottom buttons don't always trigger / sometimes stick
 * Right arrow doesn't always trigger
-* Occasional [chirping](http://forums.adafruit.com/viewtopic.php?f=8&t=92488&p=474226) from speakers
+* Occasional [chirping](http://forums.adafruit.com/viewtopic.php?f=8&t=92488&p=474226) from speakers. [Post](http://northernhope.blogspot.com/2015/12/pocket-pigrrl-retropie-in-your-pocket.html) with picture of wiring that may help.
 * Using wheezy instead of a jessie based image
 
 ### Hardware
