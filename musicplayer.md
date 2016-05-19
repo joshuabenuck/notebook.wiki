@@ -1,3 +1,37 @@
+### Goal
+
+Make a music player using some (mostly) idle components:
+
+* VMUSIC2: Bought when I first started dabbling with electronics.
+* Particle Core
+* 16x2 LCD Display
+* Old 2gb USB drive
+* A RadioShack PIR sensor
+* RGB LED
+
+### Enclosure Ideas
+
+The parts will be housed in a custom 3d printed enclosure. 65mm high, 80mm wide on the inside, and (at least) 65mm deep.
+
+* Started with 80 mm cube (used in Lync Status Lights project)
+* Have a 20mm base with an inductive power transmitter that I'd like to reuse
+* Need top to be 80mm wide on the inside instead of the outside
+* Which means the top and bottom will not align anymore
+* Maybe use the extra width to make a stand that fits over the base?
+* Top should contain an LED / be printed in Natural PLA
+* Front to house LCD and motion detector
+* Left to house speaker
+* Right to house buttons
+
+### Feature Ideas
+
+* Play all songs on the drive
+* Show name of current song on the display
+* Buttons to navigate (until then, just play once power is applied?)
+* Send song name up to particle cloud
+* Allow music to be restarted via a phone interface
+* Be inductively powered
+
 ### VMUSIC2 Resources
 
 * [Vinculum Firmware Manual](http://www.ftdichip.com/Firmware/Precompiled/UM_VinculumFirmware_V205.pdf)
