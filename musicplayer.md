@@ -23,6 +23,18 @@ The parts will be housed in a custom 3d printed enclosure. 65mm high, 80mm wide 
 * Left to house speaker
 * Right to house buttons
 
+Measurements
+
+* Display: 71.5 x 27
+* Display PCB: 80.6 x 36
+* PIR Bulb: 23.5 x 23.5
+* With jumpers: 27
+* Jumpers: 11 tall
+* PIR PCB: 35 wide x 25 tall
+* Speaker: 40 diameter
+* VMUSIC2 w/ drive: 54 x 61
+* Core: 37 x 20
+
 ### Feature Ideas
 
 * Play all songs on the drive
