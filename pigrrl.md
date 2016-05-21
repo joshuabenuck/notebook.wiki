@@ -39,9 +39,15 @@
 
 #### Directory of games from other sources
 
+* [List](https://wiki.archlinux.org/index.php/List_of_games)
 * [OpenTyrian](http://dosonthepi.blogspot.co.uk/2015/02/install-opentyrian.html) - I remember playing this when I was younger.
 * [RPiMan](http://www.newsdownload.co.uk/pages/RPiPiMan.html) - Pac man look alike written in python.
 * [PacMan](http://pinproject.com/pacman/pacman.htm) - More full featured pac man clone, but runs very slowly on the pi.
+* [NJAM](http://njam.sourceforge.net/)
+
+### Cave Story
+
+* [Fan Site](http://www.cavestory.org/download/cave-story.php)
 
 ### Emulators
 
