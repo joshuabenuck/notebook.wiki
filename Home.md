@@ -16,6 +16,7 @@ Continual projects:
 
 - [[Contributions]] - A place to track ideas for possible open source project contributions.
 - [[printlog]] - Print history
+- [[games]] - Info on game development
 
 Hardware research:
 
