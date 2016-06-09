@@ -26,6 +26,7 @@ Hardware research:
 - [[surface]] - Experience running Linux on a Surface Pro 1.
 - [[buspirate]] - Documentation on a v3 bus pirate.
 - [[tessel]] - Info about tessel v1.
+- [[d2000]] - Info on the D2000 development board.
 
 Protocol research:
 
