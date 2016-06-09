@@ -60,3 +60,4 @@ Measurements
 * [Adafruit Tutorial](https://learn.adafruit.com/character-lcds/character-vs-graphical-lcds) on hooking up the LCD to an arduino.
 * [LCD Datasheet](https://cdn-shop.adafruit.com/product-files/181/p181.pdf)
 * [Adafruit Product Page](https://www.adafruit.com/products/181)
+* [Techniques](http://electronics.stackexchange.com/questions/2574/arduino-hooking-up-lcd-without-pot) for using the LCD without a potentiometer.
