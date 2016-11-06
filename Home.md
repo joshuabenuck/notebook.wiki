@@ -15,6 +15,7 @@ Projects:
 Continual projects:
 
 - [[Contributions]] - A place to track ideas for possible open source project contributions.
+- [[electron]] - Musings / notes about my work with Atom's Electron project.
 - [[printlog]] - Print history
 - [[games]] - Info on game development
 
