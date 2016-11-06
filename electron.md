@@ -8,16 +8,16 @@ My current project is an evolution of that editor. I want to add proper layout s
 
 One of the projects I want to eventually write is a web based terminal emulator. Here are some interesting existing projects along the same lines.
 
-* [Black Screen][https://github.com/shockone/black-screen]
-* [Hyper][https://github.com/zeit/hyper]
+* [Black Screen](https://github.com/shockone/black-screen)
+* [Hyper](https://github.com/zeit/hyper)
 
 ## Windows support
 
 Here are issues tracking the addition of Windows support to some of the above projects.
 
-* [for Black Screen][https://github.com/shockone/black-screen/issues/800]
-* [for Hyper][https://github.com/zeit/hyper/issues/167]
-* [pull request for Hyper][https://github.com/zeit/hyper/pull/946]
+* [for Black Screen](https://github.com/shockone/black-screen/issues/800)
+* [for Hyper](https://github.com/zeit/hyper/issues/167)
+* [pull request for Hyper](https://github.com/zeit/hyper/pull/946)
 
 ## Electron contributions
 
