@@ -37,6 +37,7 @@ Pixycam will be the first deployed as it is already functional. This will only w
 * (GoPiGo's browser streaming example)[https://github.com/DexterInd/GoPiGo/blob/master/Software/Python/Examples/Browser_Streaming_Robot/camera_streamer.py]
 * (DawnRobotics' raspberry_pi_camera_streamer)[https://bitbucket.org/DawnRobotics/raspberry_pi_camera_streamer] - Used by the above example
 * [SO Post on parsing MJPEG](http://stackoverflow.com/questions/21702477/how-to-parse-mjpeg-http-stream-from-ip-camera) - Would be useful to put on my Pocket PiGrrl to produce a video enable remote control!
+* [H.264 post](https://sidbala.com/h-264-is-magic/) - Provides some insight into video compression.
 
 #### Remote control
 
