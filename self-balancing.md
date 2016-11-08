@@ -30,7 +30,7 @@ A 12V lipo will provide the power to the motors. A separate battery will power t
 
 If using a raspberry pi camera, not sure if an older pi or a pi zero will be used in the build.
 
-Pixycam will be the first deployed as it is already functional.
+Pixycam will be the first deployed as it is already functional. This will only work for the object tracking use cases. For real time video remote control, the pixymon program will need to be understood in order to learn how to extract images and serve them over HTTP. See (pixymon source)[https://github.com/charmedlabs/pixy/tree/master/src/host/pixymon].
 
 #### Other resources
 
