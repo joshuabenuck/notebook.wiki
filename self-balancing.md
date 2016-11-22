@@ -58,3 +58,12 @@ The B-Robot EVO uses a UDP protocol originally designed for digital music. TODO:
 * Basic obstacle avoidance via a sonar sensor
 * Voice control w/ audible responses?
 * Battery sensor to warn when the battery is getting low
+
+#### Wheeled Robot
+
+While trying to build a wheeled robot, I ran into a few unexpected surprises.
+
+* The Pixy cannot get enough current when running off of the arduino's ICSP cable and running the pan / tilt mount. It goes kinda crazy. I have to power it over USB to get it to work.
+* My Seeed Studio Motor Shield V2 uses pins D8-13, most of which are taken by the ICSP header needed by the Pixy!
+
+Back to the drawing board. Looks like I'll have to get the feather working sooner than I thought!
