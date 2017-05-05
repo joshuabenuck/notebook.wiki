@@ -12,6 +12,7 @@ Projects:
 | [[portable-sbc]] | Idea Phase | Very few | What would it take to create a portable single board computer? |
 | [[self-balancing]] | Idea Phase | Most? | Self-balancing robot that navigates via vision. |
 | [[musicplayer]] | Implementation Phase | Most | Music player for a kid's room based on a VMUSIC2 and Particle Core |
+
 Continual projects:
 
 - [[Contributions]] - A place to track ideas for possible open source project contributions.
