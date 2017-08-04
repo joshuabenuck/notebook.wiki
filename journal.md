@@ -4,6 +4,23 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/03/17
 
+#### Web Server on Huzzah
+
+Based on the [example](https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266WiFi/examples/WiFiWebServer/WiFiWebServer.ino).
+
+    #include <ESP8266WiFi.h>
+    WiFiServer server(80);
+    server.begin();
+    WiFiClient client = server.available();
+    if (client) ....
+    while(!client.available()) sleep(1);
+    String req = client.readStringUntil('\r');
+    client.flush();
+    if (req == "/") // process...
+    client.print("response");
+
+TODO: Look up how to structure a json response as that is lighter weight that returning HTML. (Or just use MQTT instead).
+
 #### /dev/ttyUSB0 and Linux
 
 A couple of days ago I moved my arduino dev environment over to my UDOO x86 only to become frustrated by the fact that, by default, my user was unable to (access /dev/ttyUSB0)[https://bbs.archlinux.org/viewtopic.php?id=122180].
@@ -13,6 +30,8 @@ Eventually, I used the udev script suggestion. Here's my /etc/udev/rules.d/50-em
 > SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", GROUP="users", MODE="0666"
 
 This works for my Adafruit Feather Huzzah.
+
+[Good article](https://wiki.archlinux.org/index.php/Udev#Accessing_Firmware_Programmers_and_USB_Virtual_Comm_Devices) with more details on udev rules.
 
 ## 08/02/17
 
