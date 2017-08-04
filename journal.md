@@ -4,6 +4,14 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/03/17
 
+#### MQTT
+
+Boomy is now running PubSubClient. It responds to "play" and "stop" commands (though play isn't parameterized yet). When attempting to implement a "list" command, I encountered a limitation in the File::printName function. It doesn't return the number of chars it uses so I don't know how much of my buffer is used (and I didn't see a stream oriented API for publishing offhand).
+
+Next time I need to see if I can either a) loop until I find the first null byte to detect how many bytes were used or b) do a deeper dive into the PubSubClient API to see if there is stream oriented API I missed.
+
+My goal is to allow for complete filename / directory management via this interface. A non-MQTT interface will likely be used to support file upload and download.
+
 #### Random (aka: need to record these somewhere so I can close the tabs)
 
 One the annoyances with using my RPi3 touchscreen is that if the screen has blanked, the touchscreen is still active so the when you touch to wake the device up, you end up clicking on something random!
