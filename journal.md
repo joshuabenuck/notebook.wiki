@@ -4,6 +4,22 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/03/17
 
+#### Random
+
+One the annoyances with using my RPi3 touchscreen is that if the screen has blanked, the touchscreen is still active so the when you touch to wake the device up, you end up clicking on something random!
+
+At first I thought [this thread](https://askubuntu.com/questions/766731/i-need-to-permanently-disable-the-touchscreen-input-ubuntu-16-04) provided a solution, but it actually disables the touchscreen which means I cannot wake up the system using the touchscreen!
+
+     xinput --list
+     xinput disable ID
+
+[This thread](https://unix.stackexchange.com/questions/88119/xorg-ignore-first-click-event-when-resuming-from-screen-blanking) has some promising recommendations for how to work around it. And [here](https://wiki.archlinux.org/index.php/Display_Power_Management_Signaling) are some commands for controlling when the screen blanks.
+
+A semi-related item I've had is to have my RPi2 turn on the TV when the XBox controller is turned on. Here's what I think would need to be done.
+
+* Detect when the controller is turned on or off. Would udev rules allow me to do this or does this require writing something which talks to the driver directly since there is a USB wireless receiver always connected (and always on)?
+* Run a command to use [HDMI CEC](https://en.wikipedia.org/wiki/Consumer_Electronics_Control) to turn on the TV and unmute or the reverse when the controller turns off. (Maybe even change inputs?)
+
 #### Web Server on Huzzah
 
 Based on the [example](https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266WiFi/examples/WiFiWebServer/WiFiWebServer.ino).
