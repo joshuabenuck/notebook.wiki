@@ -2,6 +2,18 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/03/17
+
+#### /dev/ttyUSB0 and Linux
+
+A couple of days ago I moved my arduino dev environment over to my UDOO x86 only to become frustrated by the fact that, by default, my user was unable to (access /dev/ttyUSB0)[https://bbs.archlinux.org/viewtopic.php?id=122180].
+
+Eventually, I used the udev script suggestion. Here's my /etc/udev/rules.d/50-embedded_devices.rules.
+
+> SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", GROUP="users", MODE="0666"
+
+This works for my Adafruit Feather Huzzah.
+
 ## 08/02/17
 
 I'm working on updating my Boomy the Boombox build. The 8.3 filename restrictions are ridiculous when you are working with MP3's.
