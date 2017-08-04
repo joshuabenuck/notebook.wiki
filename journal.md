@@ -4,7 +4,7 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/03/17
 
-#### Random
+#### Random (aka: need to record these somewhere so I can close the tabs)
 
 One the annoyances with using my RPi3 touchscreen is that if the screen has blanked, the touchscreen is still active so the when you touch to wake the device up, you end up clicking on something random!
 
@@ -19,6 +19,22 @@ A semi-related item I've had is to have my RPi2 turn on the TV when the XBox con
 
 * Detect when the controller is turned on or off. Would udev rules allow me to do this or does this require writing something which talks to the driver directly since there is a USB wireless receiver always connected (and always on)?
 * Run a command to use [HDMI CEC](https://en.wikipedia.org/wiki/Consumer_Electronics_Control) to turn on the TV and unmute or the reverse when the controller turns off. (Maybe even change inputs?)
+
+For my Boomy, I'm converting some MP4s to MP3s. Initially I used VLC, but [ffmpeg](https://askubuntu.com/questions/35457/converting-aac-to-mp3-via-command-line) is a more approachable / scriptable option.
+
+> The most appropriate command line tool is the ffmpeg utility available to be installed via the software center/synaptic manager.
+
+> A command line example would be something like this for Constant Bitrate Mode (CBR):
+
+    ffmpeg -i inputfile.m4a -c:a libmp3lame -ac 2 -b:a 190k outputfile.mp3
+
+> Or even better for Variable Bitrate Mode (VBR):
+
+    ffmpeg -i inputfile.m4a -c:a libmp3lame -ac 2 -q:a 2 outputfile.mp3
+
+> More information on mp3 encoding with FFmpeg can be seen here:
+
+> [FFmpeg MP3 Encoding Guide](https://trac.ffmpeg.org/wiki/Encode/MP3)
 
 #### Web Server on Huzzah
 
