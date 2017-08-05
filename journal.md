@@ -2,6 +2,16 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/04/17
+
+#### On eliminating checked in secrets
+
+One of the challenges with developing in the open relates to how to publish code which has to deal with secrets which you do not want openly published. One of the most common is code which contains WiFi credentials. The common practice in the ESP8266 Arduino community is to have two variables in the sketch which have default values that you need to replace with your own credentials, but this is annoying if you want to then upstream a change (or later publish a derived work)!
+
+My original thought to solve this was to just create a config.h and then swap out my version for the generic version before checking in, but this also requires a lot of manual effort if you are to keep the name the same. A previous project I worked on used the *config.h.example" approach. This then allows *config.h* to be put in gitignore and there is no longer any risk of WiFi credentials being checked in by accident.
+
+Since my Boomy project has an SD card, I decided to just store the credentials in files on the card itself. For projects which don't have ready access to an SD card, I think I'll use EEPROM storage similar to [this example](https://github.com/chriscook8/esp-arduino-apboot/) (though I'm more likely to use the AP mode to allow you to choose a pre-existing network or just have the device serve as the mobile access point for the project as a whole).
+
 ## 08/03/17
 
 #### MQTT
