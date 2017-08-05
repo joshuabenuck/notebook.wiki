@@ -4,6 +4,20 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/04/17
 
+#### Progress!
+
+Boomy can now play any file stored on the SD card including the ones with LFN's.
+
+Commands currently supported:
+
+* list
+* /play/path of mp3 file
+* stop
+
+The *list* command needs some work so it includes the pathname with each entry instead of indenting them under the name of the directory. Even with the very long mp3 names on the SD card, only about half of the available message size is taken so this should be sufficient for my needs.
+
+Next up is improving the consistency of command names, implementing a rudimentary UI, implementing file rename, supporting downloading files from the SD card, supporting uploading of new files, implementing dynamic assignments of mp3s to IR buttons, normalizing the volume of the mp3s, and completing the physical build.
+
 #### On eliminating checked in secrets
 
 One of the challenges with developing in the open relates to how to publish code which has to deal with secrets which you do not want openly published. One of the most common is code which contains WiFi credentials. The common practice in the ESP8266 Arduino community is to have two variables in the sketch which have default values that you need to replace with your own credentials, but this is annoying if you want to then upstream a change (or later publish a derived work)!
