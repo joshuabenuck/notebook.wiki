@@ -4,6 +4,35 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/05/17
 
+#### Conciseness vs robustness
+
+First off, higher level languages like Python, Java, and C++ have totally spoiled me...
+
+Take the following code. It contains two solutions to finding the index of the next slash.
+    size = sizeof("/track/")-1;
+    if (strncmp((char*)payload, "/track/", size) == 0) {
+      // Solution option #1
+      char* p = (char*)&payload[size];
+      char* slash_index = p;
+      // TODO: bounds checking?
+      while(*slash_index != '/') slash_index++;
+
+      // Solution #2
+      int i = size;
+      int slash_i = i;
+      while(payload[slash_i] != '/' && slash_i < length) slash_i++;
+    }
+
+The first option is nice as it is very concise, but to implement bounds checking requires some pointer arithmetic to determine when you are about to walk off the end of the buffer.
+
+The second option is overall simpler and safer. Writing both side by side helped illustrate the trade offs. Though now I realize that finding the next slash is the wrong problem to solve.
+
+The code needs to extract an int which should come after the slash, but before the next slash. I either need to store all chars until the slash in a buffer (in order to call atoi while ignoring the rest of the string) or I need to just manually do the conversion in the loop (my now preferred approach).
+
+#### Writing in order to avoid analysis paralysis
+
+There are times when coding when the solution which presents itself is workable, but feels somehow off. I find when I choose to avoid implementing the solution at hand, progress to a better solution is slowed or stopped. Lesson? Implement it. A better solution, if there is one, will present itself as you experience the less ideal solution.
+
 #### Boomy
 
 Current set of commands:
