@@ -4,6 +4,16 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/05/17
 
+#### Thoughts
+
+The MQTT interface is really starting to take shape. The core number buttons can now be remapped w/ the state saved to and loaded from the SD card.
+
+SD file rename, upload, and download are still missing. There is very little bounds checking or error handling throughout the code. What I have now is in a state where it would be worthwhile committing.
+
+I'm not sure if I am going to tackle remapping keys to something other than playing MP3s, painting the enclosure, assembling the enclosure, creating a web UI, reworking it to work offline, or reworking it to work stand alone (w/ web interface) next.
+
+There's lots still to do!
+
 #### Conciseness vs robustness
 
 First off, higher level languages like Python, Java, and C++ have totally spoiled me...
@@ -42,6 +52,8 @@ Current set of commands:
 * /vol+, /vol-, /volmax
 * /press/[0-9]
 * /list, /list/*path*
+* /tracks, /tracks/save
+* /track/[0-9], /track/[0-9]/*path to file*
 
 #### Available RAM on an Arduino
 
