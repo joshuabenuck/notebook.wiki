@@ -2,6 +2,42 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/05/17
+
+#### Boomy
+
+Current set of commands:
+
+* /play/*path to file*
+* /stop
+* /vol+, /vol-, /volmax
+* /press/[0-9]
+* /list, /list/*path*
+
+#### Available RAM on an Arduino
+
+I just [ran across](http://forum.arduino.cc/index.php?topic=213683.0) this interesting code snippet. Not sure it works on an ESP8266.
+
+    #ifdef __arm__
+    // should use uinstd.h to define sbrk but Due causes a conflict
+    extern "C" char* sbrk(int incr);
+    #else  // __ARM__
+    extern char *__brkval;
+    extern char __bss_end;
+    #endif  // __arm__
+    
+    /** Amount of free RAM
+    * \return The number of free bytes.
+    */
+    int FreeRam() {
+      char top;
+    #ifdef __arm__
+      return &top - reinterpret_cast<char*>(sbrk(0));
+    #else  // __arm__
+      return __brkval ? &top - __brkval : &top - &__bss_end;
+    #endif  // __arm__
+    }
+
 ## 08/04/17
 
 #### Progress!
