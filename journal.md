@@ -4,6 +4,27 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 ## 08/06/17
 
+#### File Manipulation Adventures
+
+ESP8266WebServer has support for file uploads and downloads, but the example code doesn't support anything other than 8.3 filenames. After swapping out the headers, redefining the SD variable, and making one more line change, it now supports LFNs.
+
+With that code integrated a local file named notes can be uploaded as /edit/testing via curl by:
+
+    curl -v -F "data=@notes;filename=/edit/test" boomy.local/edit
+
+And the text "Lorem ipsum" can be uploaded as /edit/testing via Javascript by:
+
+    var formData = new FormData();
+    var blob = new Blob(['Lorem ipsum'], { type: 'plain/text' });
+    formData.append('data', blob, '/edit/testing');
+    var request = new XMLHttpRequest();
+    request.open('POST', 'http://boomy.local/edit');
+    request.send(formData);
+
+I still haven't figured out how to echo the contents of the file I want uploaded via curl (aka the equivalent of the Javascript code).
+
+With the ability to upload a file naturally comes the desire to delete a file which can be done by sending the message /remove/*path* via MQTT. The web server also supports file creation and deletion, but I haven't exercised that functionality yet.
+
 #### Boomy
 
 My latest Boomy code is checked in with an updated readme. While writing that I realized it still isn't in a state where it can be easily used by anyone else, but I have some ideas on how to change that!
