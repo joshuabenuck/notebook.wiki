@@ -6,7 +6,7 @@ This is a dev journal to keep track of lessons learned during hacking sessions.
 
 #### File Manipulation Adventures
 
-ESP8266WebServer has support for file uploads and downloads, but the example code doesn't support anything other than 8.3 filenames. After swapping out the headers, redefining the SD variable, and making one more line change, it now supports LFNs.
+ESP8266WebServer has support for file uploads and downloads, but the example code doesn't support anything other than 8.3 filenames. After swapping out the headers, redefining the SD variable, and making one more line change, it now supports LFNs. (The server is extremely slow, but digging into [this issue](https://github.com/esp8266/Arduino/issues/1853) may allow me to speed it up once my needs motivate me to spend the time.)
 
 With that code integrated a local file named notes can be uploaded as /edit/testing via curl by:
 
