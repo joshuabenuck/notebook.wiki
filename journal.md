@@ -2,6 +2,20 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/06/17
+
+#### Boomy
+
+My latest Boomy code is checked in with an updated readme. While writing that I realized it still isn't in a state where it can be easily used by anyone else, but I have some ideas on how to change that!
+
+My oldest son and I did some painting of the physical build. There's a lot less orange, but it still doesn't look as nice as the three color print done by Adafruit. One of these days I'll buy some black and white filament!
+
+#### Linux Desktops
+
+Sometimes Linux desktops are so baffling difficult to configure that I wonder why I still love Linux so much!
+
+Case in point is trying to figure out how to add a [launcher button to Unity](https://askubuntu.com/questions/829099/ubuntu-16-04-how-do-i-add-remove-pinned-apps-to-unity-launcher-via-terminal). I ended up using the *alacarte* utility as I didn't want to mess with manually creating a .desktop file. What I should have just done is redirected arduino's output to /dev/null as I just wanted to stop seeing the console output in the terminal I used to launch it.
+
 ## 08/05/17
 
 #### Thoughts
