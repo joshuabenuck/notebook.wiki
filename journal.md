@@ -12,7 +12,7 @@ With that code integrated a local file named notes can be uploaded as /edit/test
 
     curl -v -F "data=@notes;filename=/edit/test" boomy.local/edit
 
-And the text "Lorem ipsum" can be uploaded as /edit/testing via Javascript by:
+And the text "Lorem ipsum" can be [uploaded](https://stackoverflow.com/questions/2198470/javascript-uploading-a-file-without-a-file) as /edit/testing via Javascript by:
 
     var formData = new FormData();
     var blob = new Blob(['Lorem ipsum'], { type: 'plain/text' });
