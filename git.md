@@ -2,7 +2,7 @@
 
     git add files_or_glob
     git commit -m "Commit message"
-    git push origin master
+    git push origin master (where master is the remote branch)
 
 ## Cleanup
 
@@ -10,6 +10,12 @@
     git checkout -- .
     git revert --abort
     git stash save; git stash drop
+
+## Renames
+
+    git mv oldfile newfile
+
+[Reference](https://help.github.com/articles/renaming-a-file-using-the-command-line/)
 
 ## Branches
 
