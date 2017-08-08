@@ -2,6 +2,20 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/07/17
+
+It's been a disappointingly slow night. The paint job is now complete enough to put the case together enough to let the kids use it. A 1200mah 3.7v battery was added to allow it to be a bit portable. The USB connection is way too far inset for my liking, but the case design needs to be modified to fix it (or the breadboard needs to be removed).
+
+As an aside: A power switch, battery level monitor, battery, and easily accessible power port are quickly becoming must haves for many projects.
+
+Next up was starting work on the web UI. A visualization of the remote was added. I reminded myself of some CSS tricks which I commonly need. On the bright side, fewer of these are requiring Google searches.
+
+Once the remote was displayed, I turned my attention to establishing an MQTT connection from the browser at which point I ran into a bump. In order to connect over MQTT in the browser, you have to use websockets and mosquitto, by default, disables websockets support when it is compiled.
+
+Moving to electron would allow this to be sidestepped, but also limits how quickly mobile support can be added.
+
+Decisions, decisions...
+
 ## 08/06/17
 
 #### File Manipulation Adventures
