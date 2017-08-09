@@ -2,6 +2,22 @@
 
 This is a dev journal to keep track of lessons learned during hacking sessions.
 
+## 08/08/17
+
+#### Back Sliding
+
+Today started off well. Boomy was used by my kids for the majority of the day. Additional tracks were added remotely (and on battery power). The 1200mah battery lasts for quite a while.
+
+The most fun part came when we used it to play an audio version of "hide and go seek". As soon as it was suggested I immediately wished we could put it into a special mode which had a delayed start and volume ramp and infinite repeat of the selected track. As it was, the game was too easy so it became a mad dash to get to it first which increased the risk of breakage.
+
+After the kids went to bed I shaved off some unwanted delays in a few of the MP3s using Audacity. The [initial tutorial](http://manual.audacityteam.org/man/tutorial_editing_an_existing_file.html) section gave me all the info needed to perform that operation. (Select the area to remove, hit Ctrl-Alt-K to delete it, and export).
+
+A quick google search later gave me the info needed to [increase the volume](https://www.iskysoft.com/video-editing/how-to-increase-volume-in-audacity.html) of another MP3 which was much quieter than the rest. Hint: Ctrl-A Effects -> Amplify.
+
+When uploading a change to allow the zero key to play a track, things took a turn for the worse. The board got stuck in bootloader mode. Removing it from the case, removing the battery, removing the MP3 wing, trying a different cord, trying the [recommended fix](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/faq) of [tying GPIO0 to ground and connecting EN to RST](https://forums.adafruit.com/viewtopic.php?f=19&t=91951&p=475182&sid=06b0492ed9b837e03a401b30b04b556d#p475182), and even trying to reflash the firmware manually all failed.
+
+Eventually I removed the feather from the breadboard only to have my UDOO x86 lock up on me. After a reboot the manual flash process worked and life went back to normal. (These lock ups remind me of what my Chromebook used to do when I had too many tabs open, but in that case a watchdog timer eventually kicked in and reset the system).
+
 ## 08/07/17
 
 It's been a disappointingly slow night. The paint job is now complete enough to put the case together enough to let the kids use it. A 1200mah 3.7v battery was added to allow it to be a bit portable. The USB connection is way too far inset for my liking, but the case design needs to be modified to fix it (or the breadboard needs to be removed).
