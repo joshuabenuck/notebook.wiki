@@ -16,7 +16,7 @@ A quick google search later gave me the info needed to [increase the volume](htt
 
 When uploading a change to allow the zero key to play a track, things took a turn for the worse. The board got stuck in bootloader mode. Removing it from the case, removing the battery, removing the MP3 wing, trying a different cord, trying the [recommended fix](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/faq) of [tying GPIO0 to ground and connecting EN to RST](https://forums.adafruit.com/viewtopic.php?f=19&t=91951&p=475182&sid=06b0492ed9b837e03a401b30b04b556d#p475182), and even trying to [reflash the firmware manually](https://nodemcu.readthedocs.io/en/master/en/flash/) all failed.
 
-Eventually I removed the feather from the breadboard only to have my UDOO x86 lock up on me. After a reboot the manual flash process worked and life went back to normal. (These lock ups remind me of what my Chromebook used to do when I had too many tabs open, but in that case a watchdog timer eventually kicked in and reset the system). Here's the commands used to reflash.
+Eventually I removed the feather from the breadboard only to have my UDOO x86 lock up on me. After a reboot the manual flash process worked and life went back to normal. (These lock ups remind me of what my Chromebook used to do when I had too many tabs open, but in that case a watchdog timer eventually kicked in and reset the system). Here are the commands used to reflash.
 
     jbenuck@udoo:/family/src/esptool$ python esptool.py --port /dev/ttyUSB0 erase_flash
     esptool.py v2.1-beta1
@@ -47,6 +47,8 @@ Eventually I removed the feather from the breadboard only to have my UDOO x86 lo
 
     Leaving...
     Hard resetting...
+
+Note that the firmware used in the above came from the [nodemcu-flasher](https://github.com/nodemcu/nodemcu-flasher) project. Since it was immediately overwritten with the arduino firmware the fact that it was out of date didn't matter.
 
 As an aside: There's an intriguing [service](https://nodemcu-build.com/) which allows you to generate your own NodeMCU firmware with just the features you want in it.
 
